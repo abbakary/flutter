@@ -1,0 +1,40 @@
+name: myapp
+description: "Advanced Car Inspection System - AI-powered vehicle inspection and driver self-service platform"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.4
+  video_player: ^2.8.1
+  path_provider: ^2.1.1
+  sqflite: ^2.3.0
+  intl: ^0.19.0
+  dio: ^5.3.2
+  provider: ^6.1.1
+  cached_network_image: ^3.3.0
+  animated_background: ^2.0.0
+  lottie: ^3.1.0
+  flutter_staggered_animations: ^1.1.1
+  glassmorphism: ^3.0.0
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/videos/
+    - assets/guides/
